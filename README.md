@@ -15,27 +15,20 @@ Many professionals spend their entire day typing reports across multiple systems
 - **Excel Analytics**: Export your daily data into a professional Excel Dashboard featuring KPI cards, charts, and detailed session breakdowns.
 - **Privacy First**: All data is stored locally on your machine in a simple CSV format.
 
-## 🛠️ Usage
+## 🚀 Quick Start (No Installation Required)
 
-### For Users
-1. Go to the `dist` folder.
-2. Run `KlavyeAnalizPro.exe`.
-3. Enter a **Job Name** (optional) and hit **START**.
-4. Minimize the app and do your work.
-5. Hit **STOP** when you are done to save the session.
-6. Click **DATA ANALYSIS** to generate your Excel report.
+You can use the application immediately without installing Python or any libraries:
+1. Navigate to the `dist/` folder.
+2. Download and run **`KlavyeAnalizPro.exe`**.
+3. **Note**: You do NOT need Python installed on your system to run the executable.
 
-### For Developers
-If you want to run the source code:
-1. Ensure you have Python installed.
-2. Install dependencies:
-   ```bash
-   pip install customtkinter pynput xlsxwriter
-   ```
-3. Run the application:
-   ```bash
-   python app.py
-   ```
+## 🛠️ Usage Instructions
+
+1. Run the application.
+2. Enter a **Job Name** (optional) and hit **START**.
+3. Minimize the app and perform your work in any system (Word, Excel, SAP, etc.).
+4. Hit **STOP** when you are finished to save the session.
+5. Click **DATA ANALYSIS** to automatically generate and open your professional Excel report.
 
 ## 📦 Project Structure
 
