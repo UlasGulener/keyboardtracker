@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+dist/
+build/
+*.spec
+
+# Data & Reports
+*.csv
+*.xlsx
+!test_*.csv
+
+# Environment
+.venv/
+env/
+venv/
+.env
+
+# System
+.DS_Store
+Thumbs.db
